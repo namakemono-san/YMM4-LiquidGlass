@@ -6,6 +6,11 @@ YukkuriMovieMaker4（以下、YMM4）用の映像エフェクトプラグイン�
 背景を縁で屈折させ、色収差・ガラスの吸収・フレネル反射を加えて
 「厚みのあるガラス板」として描画します。
 
+◆ 動作確認済みバージョン
+
+- YukkuriMovieMaker v4.58.0.0
+- YukkuriMovieMaker v4.58.0.0 Lite
+
 ◆ インストール
 
 YMM4LiquidGlass.ymme をダブルクリックしてください。

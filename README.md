@@ -3,6 +3,11 @@
 **YMM4 Liquid Glass** は、Apple の Liquid Glass 風のガラスパネルを描画する**YukkuriMovieMaker4**（以下、YMM4）用の映像エフェクトプラグインです。  
 背景をスネルの法則にもとづいて屈折させ、色収差と鏡面ハイライトを加えることで、単なる「すりガラス（ぼかし）」ではない、厚みのあるガラス板として描画します。
 
+## 動作確認済みバージョン
+
+- YukkuriMovieMaker v4.58.0.0
+- YukkuriMovieMaker v4.58.0.0 Lite
+
 ## インストール手順
 
 1. 本リポジトリのリリースページから **`YMM4LiquidGlass.ymme`** をダウンロードします。
