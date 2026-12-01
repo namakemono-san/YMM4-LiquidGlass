@@ -20,7 +20,7 @@
         <VorticeDir>$(YMM4_PATH)\</VorticeDir>
     </PropertyGroup>
     <PropertyGroup Condition="!Exists('$(YMM4_PATH)\YukkuriMovieMaker.Plugin.dll')">
-        <VorticeDir>$(MSBuildThisFileDirectory)..\..\libs\</VorticeDir>
+        <VorticeDir>$(MSBuildThisFileDirectory)..\libs\</VorticeDir>
     </PropertyGroup>
 
     <ItemGroup Condition="Exists('$(YMM4_PATH)\YukkuriMovieMaker.Plugin.dll')">
@@ -34,10 +34,10 @@
 
     <ItemGroup Condition="!Exists('$(YMM4_PATH)\YukkuriMovieMaker.Plugin.dll')">
         <Reference Include="YukkuriMovieMaker.Plugin"
-                   HintPath="..\..\libs\YukkuriMovieMaker.Plugin.dll"
+                   HintPath="..\libs\YukkuriMovieMaker.Plugin.dll"
                    Private="false" ExcludeAssets="runtime" />
         <Reference Include="YukkuriMovieMaker.Controls"
-                   HintPath="..\..\libs\YukkuriMovieMaker.Controls.dll"
+                   HintPath="..\libs\YukkuriMovieMaker.Controls.dll"
                    Private="false" ExcludeAssets="runtime" />
     </ItemGroup>
 

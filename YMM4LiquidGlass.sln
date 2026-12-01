@@ -1,6 +1,6 @@
 
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YMM4LiquidGlass", "src/YMM4LiquidGlass/YMM4LiquidGlass.csproj", "{B3368F24-5DB8-42D6-B5DB-451EE00DF8C2}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YMM4LiquidGlass", "YMM4LiquidGlass\YMM4LiquidGlass.csproj", "{B3368F24-5DB8-42D6-B5DB-451EE00DF8C2}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
