@@ -13,6 +13,7 @@
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <OutDir>$(MSBuildThisFileDirectory)..\build\$(Configuration)\</OutDir>
     <UsesYmm4>true</UsesYmm4>
+    <Ymm4PluginName>YMM4LiquidGlass</Ymm4PluginName>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)' == 'Debug'">

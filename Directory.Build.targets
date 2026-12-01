@@ -21,4 +21,13 @@
     </ItemGroup>
   </Target>
 
+  <Target Name="DeployToYmm4" AfterTargets="Build" DependsOnTargets="ComputeFilesToPublish"
+          Condition="'$(CI)' != 'true' And '$(Ymm4PluginName)' != '' And Exists('$(YMM4_PATH)\YukkuriMovieMaker.exe')">
+    <Copy SourceFiles="@(ResolvedFileToPublish)"
+          DestinationFiles="@(ResolvedFileToPublish->'$(YMM4_PATH)\user\plugin\$(Ymm4PluginName)\%(RelativePath)')"
+          SkipUnchangedFiles="true"
+          ContinueOnError="WarnAndContinue"
+          Retries="0" />
+  </Target>
+
 </Project>
