@@ -1,5 +1,10 @@
 <Project>
-  
+
+  <Target Name="EnsureYmm4Path" BeforeTargets="ResolveAssemblyReferences"
+          Condition="'$(UsesYmm4)' == 'true' And !Exists('$(YMM4_PATH)\YukkuriMovieMaker.Plugin.dll')">
+    <Error Text="YMM4 のインストールフォルダが見つかりません。環境変数 YMM4_PATH に設定するか、dotnet build -p:YMM4_PATH=&quot;C:\path\to\YukkuriMovieMaker&quot; のように指定してください。（現在の値: '$(YMM4_PATH)'）" />
+  </Target>
+
   <Target Name="ExcludeHostProvidedFromBuild" AfterTargets="ResolveReferences">
     <ItemGroup>
       <ReferenceCopyLocalPaths
