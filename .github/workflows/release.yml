@@ -32,7 +32,7 @@ jobs:
         id: version
         shell: pwsh
         run: |
-          $tag = "${{ github.ref_name }}"
+          $tag = $env:GITHUB_REF_NAME
           "version=$($tag.TrimStart('v'))" >> $env:GITHUB_OUTPUT
 
       - name: Publish
