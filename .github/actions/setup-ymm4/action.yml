@@ -40,7 +40,7 @@ runs:
 
     - name: Restore cached YMM4
       id: cache
-      uses: actions/cache@v4
+      uses: actions/cache@v6
       with:
         path: ymm4
         key: ymm4-${{ runner.os }}-${{ steps.meta.outputs.tag }}
