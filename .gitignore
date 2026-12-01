@@ -516,3 +516,8 @@ $RECYCLE.BIN/
 *.lnk
 
 # End of https://www.toptal.com/developers/gitignore/api/rider,csharp,windows,dotfilessh,dotsettings,dotnetcore
+
+.idea/
+build/
+publish/
+*.ymme

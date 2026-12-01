@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <GenerateRuntimeConfigurationFiles>false</GenerateRuntimeConfigurationFiles>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <OutDir>$(MSBuildThisFileDirectory)..\build\$(Configuration)\</OutDir>
+    <UsesYmm4>true</UsesYmm4>
+    <Ymm4PluginName>YMM4LiquidGlass</Ymm4PluginName>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
+    <DebugType>portable</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' != 'Debug'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="YukkuriMovieMaker.Plugin" HintPath="$(YMM4_PATH)\YukkuriMovieMaker.Plugin.dll" Private="false" ExcludeAssets="runtime" />
+    <Reference Include="YukkuriMovieMaker.Controls" HintPath="$(YMM4_PATH)\YukkuriMovieMaker.Controls.dll" Private="false" ExcludeAssets="runtime" />
+    <Reference Include="Vortice.Direct2D1" HintPath="$(YMM4_PATH)\Vortice.Direct2D1.dll" Private="false" ExcludeAssets="runtime" />
+    <Reference Include="Vortice.DirectX" HintPath="$(YMM4_PATH)\Vortice.DirectX.dll" Private="false" ExcludeAssets="runtime" />
+    <Reference Include="Vortice.Mathematics" HintPath="$(YMM4_PATH)\Vortice.Mathematics.dll" Private="false" ExcludeAssets="runtime" />
+    <Reference Include="SharpGen.Runtime" HintPath="$(YMM4_PATH)\SharpGen.Runtime.dll" Private="false" ExcludeAssets="runtime" />
+    <Reference Include="SharpGen.Runtime.COM" HintPath="$(YMM4_PATH)\SharpGen.Runtime.COM.dll" Private="false" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ComputeSharp.D2D1" Version="3.2.0" />
+  </ItemGroup>
+
+</Project>
