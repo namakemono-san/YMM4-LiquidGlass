@@ -1,7 +1,7 @@
 ◆ YMM4 Liquid Glass
 
 YMM4 Liquid Glass は、Apple の Liquid Glass 風のガラスパネルを描画する
-YukkuriMovieMaker4（以下、YMM4）用の映像エフェクトプラグインです。
+ゆっくりMovieMaker4（以下、YMM4）用の映像エフェクトプラグインです。
 
 背景を縁で屈折させ、色収差・ガラスの吸収・フレネル反射を加えて
 「厚みのあるガラス板」として描画します。
